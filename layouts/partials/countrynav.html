@@ -1,0 +1,6 @@
+{{ $cur := .country }}
+<div class="country-nav">
+  {{ range index hugo.Data "countries" }}
+  <a href="/gallery/{{ .slug }}/" {{ if eq .slug $cur }}aria-current="page"{{ end }}>{{ .name }} <span class="n">({{ .count }})</span></a>
+  {{ end }}
+</div>

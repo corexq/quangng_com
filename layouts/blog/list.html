@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="hero"><div class="wrap"><h1>Blog</h1><p>Travel notes &amp; stories</p></div></section>
+<div class="wrap"><div class="post-list">
+  {{ range .Pages.ByDate.Reverse }}
+  {{ $thumb := .Params.featured }}
+  <article class="post-card">
+    {{ if $thumb }}<div class="thumb"><img src="{{ $thumb }}" alt="{{ .Title }}" loading="lazy"></div>{{ end }}
+    <div>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <div class="meta">{{ .Date.Format "2006-01-02" }}</div>
+      {{ with .Params.categories }}<div class="cats">{{ range . }}<a href="/blog/">{{ . }}</a> {{ end }}</div>{{ end }}
+      <p>{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 180 }}{{ end }}</p>
+    </div>
+  </article>
+  {{ end }}
+</div></div>
+{{ end }}

@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{ $isPost := eq .Section "blog" }}
+<article class="article">
+  <h1>{{ .Title }}</h1>
+  {{ if $isPost }}
+  <div class="meta">{{ .Date.Format "2006-01-02" }}{{ with .Params.categories }} &middot; {{ delimit . " &middot; " }}{{ end }}</div>
+  {{ end }}
+  <div class="content">{{ .Content }}</div>
+  {{ if $isPost }}
+  <p style="margin-top:30px"><a href="/blog/">&larr; All posts</a></p>
+  {{ end }}
+</article>
+{{ end }}

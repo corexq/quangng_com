@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "indonesia",
+    "name": "Indonesia",
+    "count": 24
+  },
+  {
+    "slug": "japan",
+    "name": "Japan",
+    "count": 57
+  },
+  {
+    "slug": "nepal",
+    "name": "Nepal",
+    "count": 21
+  },
+  {
+    "slug": "philippines",
+    "name": "Philippines",
+    "count": 18
+  },
+  {
+    "slug": "south-korea",
+    "name": "South Korea",
+    "count": 18
+  },
+  {
+    "slug": "thailand",
+    "name": "Thailand",
+    "count": 48
+  },
+  {
+    "slug": "vietnam",
+    "name": "Vietnam",
+    "count": 29
+  }
+]

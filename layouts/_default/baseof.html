@@ -1,0 +1,23 @@
+{{ $site := index hugo.Data "site" }}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ $site.name }} · photography{{ else }}{{ .Title }} · {{ $site.name }}{{ end }}</title>
+  <meta name="description" content="{{ $site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  {{ partial "header.html" . }}
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  <div class="lb" id="lb"><span class="close" onclick="document.getElementById('lb').classList.remove('open')">&times;</span><img src="" alt=""><div class="cap"></div></div>
+  <script src="/js/main.js"></script>
+</body>
+</html>

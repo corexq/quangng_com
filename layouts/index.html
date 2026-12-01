@@ -1,0 +1,15 @@
+{{ define "main" }}
+{{ $slides := index hugo.Data "slides" }}
+{{ $site := index hugo.Data "site" }}
+{{ if $slides.images }}
+<div class="hero-slider" id="heroSlider" data-speed="{{ $slides.speed_ms }}" data-anim="{{ $slides.animation_speed_ms }}">
+  {{ range $i, $src := $slides.images }}
+  <div class="slide{{ if eq $i 0 }} active{{ end }}" style="background-image:url('{{ $src }}')"></div>
+  {{ end }}
+  <div class="arrow prev" role="button" aria-label="Previous photo">&#10094;</div>
+  <div class="arrow next" role="button" aria-label="Next photo">&#10095;</div>
+</div>
+{{ else }}
+<section class="hero"><div class="wrap"><h1>{{ $site.name }}</h1><p>{{ $site.description }}</p></div></section>
+{{ end }}
+{{ end }}

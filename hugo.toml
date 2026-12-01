@@ -1,0 +1,15 @@
+baseURL = "/"
+locale = "en-us"
+title = "Quang Nguyen"
+disableKinds = ["RSS", "sitemap", "taxonomy", "term"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true   # allow raw HTML (YouTube iframes) in markdown bodies
+  [markup.highlight]
+    noClasses = false
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML"]

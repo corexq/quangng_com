@@ -1,0 +1,5 @@
+<div class="grid">
+  {{ range .photos }}
+  <a class="tile" href="{{ .src }}"><img src="{{ .src }}" alt="{{ .cap }}" loading="lazy"><span class="cap">{{ .cap }}</span></a>
+  {{ end }}
+</div>

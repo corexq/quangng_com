@@ -1,0 +1,14 @@
+{
+  "images": [
+    "/images/webp/hero/A7C06127.webp",
+    "/images/webp/hero/A7C05378.webp",
+    "/images/webp/hero/DSC02272.webp",
+    "/images/webp/hero/A7C04411.webp",
+    "/images/webp/hero/A7C04979.webp",
+    "/images/webp/hero/A7C04768.webp",
+    "/images/webp/hero/A7C09706.webp"
+  ],
+  "speed_ms": 11000,
+  "animation": "fade",
+  "animation_speed_ms": 2000
+}
