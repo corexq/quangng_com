@@ -1,10 +1,14 @@
 {{ define "main" }}
 {{ $country := .Params.country | default "main" }}
 {{ $photos := index (index hugo.Data "gallery") $country }}
-<section class="hero"><div class="wrap"><h1>{{ .Title }}</h1><p>{{ len $photos }} photos</p></div></section>
-<div class="wrap">
-  {{ partial "countrynav.html" (dict "country" $country) }}
-  {{ if ne $country "main" }}<h2 class="section-title">{{ .Title }}</h2>{{ end }}
-  {{ partial "grid.html" (dict "photos" $photos) }}
+<div class="wrap gallery-layout">
+  <aside class="gallery-aside">
+    <h1 class="aside-title">Gallery</h1>
+    {{ partial "countrynav.html" (dict "country" $country) }}
+  </aside>
+  <div class="gallery-content">
+    <h2 class="section-title">{{ if eq $country "main" }}All Photos{{ else }}{{ .Title }}{{ end }} <span class="count">{{ len $photos }} photos</span></h2>
+    {{ partial "grid.html" (dict "photos" $photos) }}
+  </div>
 </div>
 {{ end }}

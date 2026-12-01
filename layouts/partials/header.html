@@ -1,13 +1,10 @@
 {{ $site := index hugo.Data "site" }}
 {{ $rp := .RelPermalink }}
-<header class="site-header"><div class="wrap">
+<header class="site-header{{ if .IsHome }} is-front{{ end }}"><div class="wrap">
 <a class="brand" href="/">{{ $site.name }} <span>&middot; photography</span></a>
 <nav class="main-nav">
   <a href="/" {{ if .IsHome }}aria-current="page"{{ end }}>Home</a>
   <a href="/gallery/" {{ if hasPrefix $rp "/gallery" }}aria-current="page"{{ end }}>Gallery</a>
-  <a href="/blog/" {{ if hasPrefix $rp "/blog" }}aria-current="page"{{ end }}>Blog</a>
   <a href="/about/" {{ if hasPrefix $rp "/about" }}aria-current="page"{{ end }}>About</a>
-  <a href="/gears/" {{ if hasPrefix $rp "/gears" }}aria-current="page"{{ end }}>Gears</a>
-  <a href="/video/" {{ if hasPrefix $rp "/video" }}aria-current="page"{{ end }}>Video</a>
 </nav>
 </div></header>

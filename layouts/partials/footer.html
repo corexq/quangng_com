@@ -1,5 +1,5 @@
 {{ $site := index hugo.Data "site" }}
 <footer class="site-footer"><div class="wrap">
-<span>&copy; {{ now.Year }} {{ $site.name }}</span>
-<span>{{ $site.description }}</span>
+<span>&copy; Copyright &nbsp;|&nbsp; {{ $site.name }} &nbsp;|&nbsp; {{ $site.domain }}</span>
+<span class="foot-links"><a href="/blog/">Blog</a><a href="/gears/">Gears</a><a href="/video/">Video</a></span>
 </div></footer>

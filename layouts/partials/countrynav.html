@@ -1,6 +1,7 @@
 {{ $cur := .country }}
-<div class="country-nav">
+<ul class="country-list">
+  <li><a href="/gallery/" {{ if eq $cur "main" }}aria-current="page"{{ end }}>Main</a></li>
   {{ range index hugo.Data "countries" }}
-  <a href="/gallery/{{ .slug }}/" {{ if eq .slug $cur }}aria-current="page"{{ end }}>{{ .name }} <span class="n">({{ .count }})</span></a>
+  <li><a href="/gallery/{{ .slug }}/" {{ if eq .slug $cur }}aria-current="page"{{ end }}>{{ .name }}</a></li>
   {{ end }}
-</div>
+</ul>
