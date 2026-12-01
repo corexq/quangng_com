@@ -27,7 +27,11 @@ document.addEventListener('keydown', function (e) {
   function prev() { show(i - 1); }
   function start() { if (timer) clearInterval(timer); timer = setInterval(next, speed); }
   function stop() { if (timer) { clearInterval(timer); timer = null; } }
-  show(0); start();
+  var startIdx = Math.floor(Math.random() * slides.length);
+  s.classList.add('no-anim');
+  show(startIdx);
+  requestAnimationFrame(function () { requestAnimationFrame(function () { s.classList.remove('no-anim'); }); });
+  start();
   var nx = s.querySelector('.arrow.next'), pv = s.querySelector('.arrow.prev');
   if (nx) nx.onclick = function () { next(); start(); };
   if (pv) pv.onclick = function () { prev(); start(); };
