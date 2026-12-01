@@ -1,7 +1,7 @@
 # Cloudflare Pages build configuration.
 # Cloudflare reads this file when the project is created from the repo, so the
 # dashboard settings and the repo stay in sync.
-name = "quangng_com"
+name = "quangng-com"
 pages_build_output_dir = "public"
 
 # Cloudflare's build container is Linux/amd64. We pin the exact Hugo release so

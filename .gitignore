@@ -11,3 +11,4 @@
 .idea/
 .vscode/
 .hugo_build.lock
+.wrangler/

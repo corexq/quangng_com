@@ -21,7 +21,7 @@ fi
 : "${CLOUDFLARE_API_TOKEN:?CLOUDFLARE_API_TOKEN not set}"
 : "${CLOUDFLARE_ACCOUNT_ID:?CLOUDFLARE_ACCOUNT_ID not set}"
 
-PROJECT="quangng_com"
+PROJECT="quangng-com"
 API="https://api.cloudflare.com/client/v4"
 AUTH=(-H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}")
 
