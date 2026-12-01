@@ -7,7 +7,6 @@
     {{ partial "countrynav.html" (dict "country" $country) }}
   </aside>
   <div class="gallery-content">
-    <h2 class="section-title">{{ if eq $country "main" }}All Photos{{ else }}{{ .Title }}{{ end }} <span class="count">{{ len $photos }} photos</span></h2>
     {{ partial "grid.html" (dict "photos" $photos) }}
   </div>
 </div>
