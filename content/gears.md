@@ -1,8 +1,8 @@
 ---
-title: "Gears"
+title: Travel Camera Gears
 ---
 
-# Travel camera gears
+
 
 ![492](static/images/webp/pages/sonya7cii-scaled.webp)
 
