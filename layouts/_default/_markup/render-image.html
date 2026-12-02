@@ -1,0 +1,4 @@
+{{- $src := .Destination -}}
+{{- $src = strings.TrimPrefix "static" $src -}}
+<img src="{{ $src | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }} />
+
