@@ -15,7 +15,7 @@ function openLB(src, cap) {
 document.addEventListener('keydown', function (e) {
   if (e.key === 'Escape') { var lb = document.getElementById('lb'); if (lb) lb.classList.remove('open'); }
 });
-// front-page slideshow: random start, crossfade on open, auto-advance (always runs)
+// front-page slideshow: random start, fade-in on open, auto-advance (always runs)
 (function () {
   var s = document.getElementById('heroSlider');
   if (!s) return;
@@ -27,6 +27,7 @@ document.addEventListener('keydown', function (e) {
   function prev() { show(i - 1); }
   function start() { if (timer) clearInterval(timer); timer = setInterval(next, speed); }
   var startIdx = Math.floor(Math.random() * slides.length);
+  i = startIdx;
   requestAnimationFrame(function () { requestAnimationFrame(function () { show(startIdx); }); });
   start();
   var nx = s.querySelector('.arrow.next'), pv = s.querySelector('.arrow.prev');
