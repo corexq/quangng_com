@@ -3,13 +3,12 @@ document.addEventListener('click', function (e) {
   var t = e.target.closest('.tile');
   if (t) {
     var img = t.querySelector('img');
-    if (img) { openLB(img.src, (t.querySelector('.cap') || {}).textContent || ''); e.preventDefault(); }
+    if (img) { openLB(img.src); e.preventDefault(); }
   }
 });
-function openLB(src, cap) {
+function openLB(src) {
   var lb = document.getElementById('lb'); if (!lb) return;
   lb.querySelector('img').src = src;
-  lb.querySelector('.cap').textContent = cap || '';
   lb.classList.add('open');
 }
 document.addEventListener('keydown', function (e) {

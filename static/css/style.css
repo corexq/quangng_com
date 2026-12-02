@@ -50,9 +50,6 @@ h2.section-title .count{color:var(--muted);font-size:1rem;font-weight:400}
 .tile{position:relative;overflow:hidden;border-radius:6px;background:var(--bg-alt);aspect-ratio:4/3;cursor:pointer}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
 .tile:hover img{transform:scale(1.06)}
-.tile .cap{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;font-size:.78rem;color:#fff;
-  background:linear-gradient(transparent,rgba(0,0,0,.6));opacity:0;transition:.25s}
-.tile:hover .cap{opacity:1}
 /* gallery: left sidebar (topics/countries) + main content */
 .gallery-layout{display:flex;gap:40px;align-items:flex-start;padding:40px 0 60px}
 .gallery-aside{width:180px;flex-shrink:0;padding-left:5px}
@@ -106,4 +103,3 @@ body.is-front .site-footer{display:none}
 .lb.open{display:flex}
 .lb img{max-width:92vw;max-height:92vh;object-fit:contain;border-radius:4px}
 .lb .close{position:absolute;top:18px;right:24px;color:#fff;font-size:2rem;cursor:pointer}
-.lb .cap{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#ddd;font-size:.9rem}
