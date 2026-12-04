@@ -1,0 +1,15 @@
+{
+  "project" : {
+    "projectName" : "Quangng_com"
+  },
+  "tasks" : [
+    {
+      "name" : "Merge Current Branch to Main",
+      "command" : "\tBRANCH=$(git branch --show-current) && [ \"$BRANCH\" != \"main\" ] && git checkout main && git pull origin main && git merge \"$BRANCH\" && git push origin main\n"
+    },
+    {
+      "name" : "Hugo server",
+      "command" : "hugo server"
+    }
+  ]
+}
